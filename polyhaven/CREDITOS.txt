@@ -1,0 +1,5 @@
+Texturas do Poly Haven (https://polyhaven.com), licença CC0 (domínio público).
+Texturas (1K): asphalt_02, concrete_floor_02, sparse_grass
+
+Imagem de satélite (public/rio/satelite.jpg): Sentinel-2 cloudless 2016 por EOX IT Services GmbH,
+contém dados Copernicus Sentinel modificados 2016. Licença CC BY 4.0.
